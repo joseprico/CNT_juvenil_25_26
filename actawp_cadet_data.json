@@ -5,7 +5,7 @@
     "team_id": "15621224",
     "team_name": "CN Terrassa Cadet",
     "coach": "Didac Cobacho",
-    "downloaded_at": "2026-12-01T09:06:44.825926",
+    "downloaded_at": "2026-12-02T07:04:33.770638",
     "parser_version": "6.3_calendar_dates"
   },
   "players": [],
@@ -14,6 +14,6 @@
   "last_results": [],
   "ranking": [],
   "rivals_form": {},
-  "last_update": "2026-12-01T10:06:46.437742+01:00",
-  "workflow_run": "5904"
+  "last_update": "2026-12-02T08:04:35.363561+01:00",
+  "workflow_run": "5905"
 }
